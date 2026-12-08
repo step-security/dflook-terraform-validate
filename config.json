@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "dflook/terraform-validate",
+    "synced_tag": "v3.1.0",
+    "synced_commit": "29a791ea3e8c3a7c0157bb21aba5a6ca59a69d6d",
+    "archived": false
+  }
+}
