@@ -155,6 +155,11 @@ not be in another, so pin the version if you want stable results.
 Credentials matter here even though no state is read: a module source may be
 private, and validation has to install modules to check what they expose.
 
+For `TERRAFORM_PRE_RUN`, each command is printed to the workflow log before it
+runs, including any values it uses. `::add-mask::` has no effect in this script,
+so it cannot hide a value fetched at runtime. If the commands use secrets, start
+the script with `set +x`.
+
 ## Development
 
 Version resolution, downloading, initialisation and the diagnostic conversion are
